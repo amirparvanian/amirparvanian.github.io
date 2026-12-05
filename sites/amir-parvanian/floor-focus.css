@@ -1,0 +1,73 @@
+/* Floor-installation chapter: keep the work surface unobstructed. */
+.render-scene[data-scene="6"] .scene-copy {
+  top: 112px;
+  bottom: auto;
+  left: clamp(22px, 4vw, 68px);
+  width: min(455px, 35vw);
+  padding: 19px 20px 21px;
+  border-left: 3px solid var(--accent);
+  border-radius: 0 12px 12px 0;
+  background: linear-gradient(110deg, rgba(6, 11, 9, .82), rgba(6, 11, 9, .57));
+  box-shadow: 0 18px 46px rgba(0, 0, 0, .20);
+  backdrop-filter: blur(10px);
+  transform: none;
+}
+.render-scene[data-scene="6"] .scene-copy h2 {
+  font-size: clamp(35px, 3.8vw, 60px);
+  line-height: .94;
+}
+.render-scene[data-scene="6"] .scene-copy > p {
+  max-width: 420px;
+  margin-top: 14px;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.render-scene[data-scene="6"] .scene-overline { margin-bottom: 12px; }
+.render-scene[data-scene="6"] .service-tags { margin-top: 14px; }
+.render-scene[data-scene="6"] .render-scrim {
+  background:
+    linear-gradient(90deg, rgba(4, 8, 7, .72) 0, rgba(4, 8, 7, .31) 27%, transparent 52%),
+    linear-gradient(180deg, rgba(3, 7, 6, .26), transparent 34%, transparent 83%, rgba(3, 7, 6, .18));
+}
+.render-scene[data-scene="6"]::after {
+  box-shadow: inset 0 0 10vw rgba(0, 0, 0, .18);
+}
+
+@media (max-width: 820px) {
+  .render-scene[data-scene="6"] .scene-copy {
+    top: 82px;
+    right: 42px;
+    bottom: auto;
+    left: 15px;
+    width: auto;
+    max-width: 465px;
+    padding: 13px 14px 14px;
+    border-radius: 0 9px 9px 0;
+    background: linear-gradient(110deg, rgba(6, 11, 9, .84), rgba(6, 11, 9, .54));
+    backdrop-filter: blur(7px);
+  }
+  .render-scene[data-scene="6"] .scene-copy h2 {
+    font-size: clamp(32px, 8.6vw, 48px);
+  }
+  .render-scene[data-scene="6"] .scene-copy > p {
+    margin-top: 9px;
+    font-size: 10.5px;
+    line-height: 1.38;
+  }
+  .render-scene[data-scene="6"] .scene-overline { margin-bottom: 8px; }
+  .render-scene[data-scene="6"] .service-tags { margin-top: 9px; }
+  .render-scene[data-scene="6"] .render-frame img,
+  .render-scene[data-scene="6"] .finish-layer img {
+    object-position: 58% center;
+  }
+}
+
+@media (max-height: 680px) and (max-width: 820px) {
+  .render-scene[data-scene="6"] .scene-copy {
+    top: 70px;
+    max-width: 420px;
+    padding: 10px 12px;
+  }
+  .render-scene[data-scene="6"] .scene-copy h2 { font-size: 31px; }
+  .render-scene[data-scene="6"] .scene-copy > p { display: none; }
+}

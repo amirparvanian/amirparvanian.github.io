@@ -1,0 +1,62 @@
+/* Mobile scene framing: show every 16:9 construction render in full, without crop or camera zoom. */
+@media (max-width: 820px) {
+  .experience-stage,
+  .scene-stack,
+  .render-scene,
+  .render-frame,
+  .finish-layer {
+    background: #0b100e;
+  }
+
+  .render-frame img,
+  .finish-layer img,
+  .render-scene[data-scene] .render-frame img,
+  .render-scene[data-scene] .finish-layer img {
+    object-fit: contain !important;
+    object-position: center 70px !important;
+    transform: none !important;
+  }
+
+  .render-scene[data-scene] .render-scrim {
+    background:
+      linear-gradient(180deg,
+        rgba(3,7,6,.18) 0,
+        rgba(3,7,6,.02) 29%,
+        rgba(3,7,6,.34) 38%,
+        rgba(3,7,6,.86) 52%,
+        #0b100e 69%,
+        #0b100e 100%);
+  }
+
+  /* The flooring copy must sit below the complete render rather than covering it. */
+  .render-scene[data-scene="6"] .scene-copy {
+    top: auto;
+    right: 32px;
+    bottom: 62px;
+    left: 15px;
+    width: auto;
+    max-width: 465px;
+  }
+}
+
+@media (max-width: 820px) and (orientation: landscape) {
+  .render-frame img,
+  .finish-layer img,
+  .render-scene[data-scene] .render-frame img,
+  .render-scene[data-scene] .finish-layer img {
+    object-position: center center !important;
+  }
+}
+
+@media (max-height: 680px) and (max-width: 820px) and (orientation: portrait) {
+  .render-frame img,
+  .finish-layer img,
+  .render-scene[data-scene] .render-frame img,
+  .render-scene[data-scene] .finish-layer img {
+    object-position: center 62px !important;
+  }
+  .render-scene[data-scene="6"] .scene-copy {
+    top: auto;
+    bottom: 52px;
+  }
+}
