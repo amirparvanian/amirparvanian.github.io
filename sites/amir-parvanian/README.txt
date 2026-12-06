@@ -1,0 +1,1 @@
+Upload index.html, logo.svg, poster.jpg, tour-mobile.mp4 and tour.mp4 to the repository folder sites/amir-parvanian/ using GitHub Desktop or Git. Keep GitHub Pages enabled in repository settings. tour.mp4 is over 25 MB so GitHub web uploads will not work.
